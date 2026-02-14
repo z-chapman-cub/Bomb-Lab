@@ -1,0 +1,1 @@
+gdb -x commands.txt --args bomb solution.txt
